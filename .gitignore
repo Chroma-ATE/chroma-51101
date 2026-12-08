@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyInstaller output (build_release.py writes outside this folder, but just in case)
+build/
+dist/
+*.spec
+
+# Recordings made while running from source
+Data/
